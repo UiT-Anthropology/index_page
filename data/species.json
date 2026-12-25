@@ -235,7 +235,10 @@
         "king-crabs"
       ],
       "bio": "Richard leads SPECIES and contributes to the king crab case, connecting Arctic fisheries, local livelihoods and global markets.",
-      "source": "main"
+      "source": "main",
+      "image": "richard-fraser.jpg",
+      "portraitSource": "https://drive.google.com/file/d/1NFZRT-5ZDHSgYpZ0aKzN-pJNPFbOBdpD/view?usp=drivesdk",
+      "portraitCredit": "Photograph supplied by the project."
     },
     {
       "id": "astrid-andersen",
