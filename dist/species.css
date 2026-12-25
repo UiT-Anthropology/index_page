@@ -143,3 +143,6 @@ button:focus-visible { outline:2px solid #a9e1d8; outline-offset:5px; }
   .story-stage .polar-section { padding-left:20px; padding-right:20px; }
 }
 @media(prefers-reduced-motion:reduce) { .case-art img { transition:none; } }
+.case-art--photo::after { display:none; }
+.case-photo-credit { margin:8px 0 0; color:#9bb4b8; font-size:11px; line-height:1.55; }
+.case-photo-credit a { text-decoration:underline; text-underline-offset:2px; }

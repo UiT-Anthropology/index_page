@@ -1,0 +1,56 @@
+{
+  "reindeer": {
+    "file": "reindeer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Reindeer_head.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and WebP compressed; circular crop and zoom applied with CSS.",
+    "context": "Illustrative species photograph; not a photograph of SPECIES fieldwork."
+  },
+  "king-crabs": {
+    "file": "king-crabs.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Redkingcrab.jpg",
+    "author": "National Oceanic and Atmospheric Administration",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "Resized and WebP compressed; circular crop and zoom applied with CSS.",
+    "context": "Illustrative species photograph; not a photograph of SPECIES fieldwork."
+  },
+  "seals": {
+    "file": "seals.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pusa_hispida_botnica_Oulu_20150516_04.JPG",
+    "author": "Estormiz",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and WebP compressed; circular crop and zoom applied with CSS.",
+    "context": "Illustrative species photograph; not a photograph of SPECIES fieldwork."
+  },
+  "polar-bears": {
+    "file": "polar-bears.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Unsplash).jpg",
+    "author": "Tim Roßkamp tim_rosskamp",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and WebP compressed; circular crop and zoom applied with CSS.",
+    "context": "Illustrative species photograph; not a photograph of SPECIES fieldwork."
+  },
+  "muskoxen": {
+    "file": "muskoxen.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Boeuf_musqu%C3%A9_(_Ovibos_moschatus).jpg",
+    "author": "Laurent Bélanger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and WebP compressed; circular crop and zoom applied with CSS.",
+    "context": "Illustrative species photograph; not a photograph of SPECIES fieldwork."
+  },
+  "lapland-cattle": {
+    "file": "../species/finncattle-pasture.webp",
+    "source": "https://drive.google.com/file/d/16QZjXwQQk58BObldWfPQ58Sv14c0U7Kt/view",
+    "author": "Annu Puurunen",
+    "license": "Project-supplied photograph",
+    "licenseUrl": null,
+    "changes": "Existing project WebP asset; circular crop applied with CSS.",
+    "context": "Northern Finncattle photograph supplied in the Luke September 2026 update."
+  }
+}

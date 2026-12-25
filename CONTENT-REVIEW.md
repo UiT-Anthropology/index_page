@@ -6,8 +6,8 @@ supplied originals and the six-page Luke PDF. Original media and the PDF are ret
 
 ## Sources
 
-- SPECIES Website Main Content.docx: identity, questions, approach, seven species,
-  six detailed cases, and the proposal's contributor list.
+- SPECIES Website Main Content.docx: identity, questions, approach, case material,
+  detailed cases, and the proposal's contributor list.
 - SPECIES_WP3_May_2026_aoa_fvb_aoa.docx: modelling aims, field sites and collaborators.
 - SPECIES WP 3 information for website.zip: two profiles and portraits, project
   update and working conceptual diagram. Mac metadata was excluded.
@@ -19,8 +19,6 @@ supplied originals and the six-page Luke PDF. Original media and the PDF are ret
 
 ## Editorial points still requiring project input
 
-- Wild ducks have a named case and contributors but no detailed case description.
-  The page is deliberately brief; it does not invent a location, methods or findings.
 - The main overview and WP3-specific contribution name different combinations of
   collaborators. Profiles preserve source-specific contributions without asserting
   that a collaborator has left the project or assigning an unconfirmed leadership role.
@@ -42,8 +40,19 @@ supplied originals and the six-page Luke PDF. Original media and the PDF are ret
 
 ## Structure and verification
 
-The static output has a homepage, About, case directory, seven case pages, a
+The static output has a homepage, About, case directory, six case pages, a
 contributor directory, media collection, field-notes index and six note pages.
 Regions, contributors, notes and media can be filtered without hiding content from
 visitors with JavaScript disabled. Cases, contributors, media and notes cross-link.
 The existing shared header and homepage scroll animation are retained.
+
+## Case study photographs
+
+The six case-card covers are maintained separately from editorial figures in
+`data/species.json` (`cardPhoto`). The homepage and Case Studies directory share
+these covers. The Finncattle cover is the project-supplied Annu Puurunen photograph
+from the Luke September 2026 PDF. No suitable live-animal photographs of the other
+five species were found in the accessible SPECIES Drive folders. Their covers use
+real photographs from Wikimedia Commons, saved locally as WebP. Each card credits
+its photographer and links to the original and the applicable license. These are
+illustrative species photographs, not necessarily photographs from SPECIES fieldwork.

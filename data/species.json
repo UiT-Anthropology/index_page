@@ -22,7 +22,15 @@
         "The project plans to jointly test and evaluate suitable drones, considering how technology can support herders without disturbing reindeer or the surrounding environment."
       ],
       "methods": "Collaborative fieldwork, dialogue with herders and the joint testing of drone technologies.",
-      "source": "main"
+      "source": "main",
+      "cardPhoto": {
+        "file": "reindeer-case-image.webp",
+        "alt": "Reindeer resting on the rocky uplands near Hammerfest, Norway",
+        "credit": "Simo Räsänen",
+        "source": "https://commons.wikimedia.org/wiki/File:Reindeer_on_Salen,_Hammerfest,_Troms_og_Finnmark,_Norway,_2022_August.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     },
     {
       "id": "king-crabs",
@@ -46,30 +54,15 @@
         "The research also follows live king crabs from northern Norway to restaurants and hotels in China. QR codes accompanying exported crabs connect consumers to stories about fishers, their families and claims to sustainability, opening questions about how Arctic marine life becomes entangled in global markets."
       ],
       "methods": "Collaborative research with fishers, marine biology and anthropological work following international trade connections.",
-      "source": "main"
-    },
-    {
-      "id": "wild-ducks",
-      "name": "Wild ducks",
-      "region": "Norway · Sápmi",
-      "place": "Sápmi",
-      "title": "A collaboration between research and art",
-      "summary": "Wild ducks are one of the seven species in SPECIES, bringing research into dialogue with Sámi artistic practice.",
-      "themes": [
-        "Art",
-        "Multispecies relations"
-      ],
-      "people": [
-        "tommy-ose",
-        "niillas-holmberg",
-        "elina-waage-mikalsen"
-      ],
-      "body": [
-        "The project overview identifies wild ducks as one of the seven species explored by SPECIES. It names Tommy Ose and Sámi artists Niillas Holmberg and Elina Waage Mikalsen as contributors.",
-        "A detailed account of this case will be shared as the collaboration develops."
-      ],
-      "methods": "Research and artistic collaboration.",
-      "source": "main"
+      "source": "main",
+      "cardPhoto": {
+        "file": "king-crabs-case-image.webp",
+        "alt": "Red king crab on a rocky underwater surface",
+        "credit": "Sasha Isachenko",
+        "source": "https://commons.wikimedia.org/wiki/File:Paralithodes_camtschaticus,_1.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "id": "seals",
@@ -102,7 +95,15 @@
         "ajos",
         "seal-practices"
       ],
-      "source": "florian"
+      "source": "florian",
+      "cardPhoto": {
+        "file": "seals-case-image.webp",
+        "alt": "Grey seal pup resting among rocks on the coast of Estonia",
+        "credit": "Jaan Minakov",
+        "source": "https://commons.wikimedia.org/wiki/File:Grey_Seal_pup,_Estonia.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "id": "lapland-cattle",
@@ -138,7 +139,12 @@
         "bovine-symposium",
         "multiomics-workshop"
       ],
-      "source": "luke"
+      "source": "luke",
+      "cardPhoto": {
+        "file": "finncattle-pasture.webp",
+        "alt": "White Northern Finncattle grazing together in a green pasture",
+        "credit": "Annu Puurunen · SPECIES / Luke project materials"
+      }
     },
     {
       "id": "polar-bears",
@@ -162,7 +168,15 @@
         "Working with hunters, families and local wildlife-management practitioners, this case investigates how different understandings of predation and sustainability intersect with climate change, colonial histories and geopolitical interests."
       ],
       "methods": "Collaborative research with hunters, families and wildlife-management practitioners.",
-      "source": "main"
+      "source": "main",
+      "cardPhoto": {
+        "file": "polar-bears-case-image.webp",
+        "alt": "Polar bear mother and cub on drift ice near Svalbard",
+        "credit": "AWeith",
+        "source": "https://commons.wikimedia.org/wiki/File:Female_polar_bear_(Ursus_maritimus)_with_cub,_Svalbard.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     },
     {
       "id": "muskoxen",
@@ -195,7 +209,15 @@
       "stories": [
         "muskox-model"
       ],
-      "source": "wp3"
+      "source": "wp3",
+      "cardPhoto": {
+        "file": "muskoxen-case-image.webp",
+        "alt": "Muskoxen in the Kong Oscar Fjord area of northeast Greenland",
+        "credit": "Hannes Grobe / AWI",
+        "source": "https://commons.wikimedia.org/wiki/File:Greenland-musk-ox_hg.jpg",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
     }
   ],
   "people": [
@@ -412,36 +434,21 @@
       "source": "main"
     },
     {
-      "id": "tommy-ose",
-      "name": "Tommy Ose",
-      "institution": "UiT",
-      "role": "Wild duck case contributor",
-      "cases": [
-        "wild-ducks"
-      ],
-      "bio": "Tommy contributes to the wild duck case, which brings research into dialogue with Sámi artistic practice.",
-      "source": "main"
-    },
-    {
       "id": "niillas-holmberg",
       "name": "Niillas Holmberg",
       "institution": "Sámi artistic collaboration",
-      "role": "Artist · Wild ducks",
-      "cases": [
-        "wild-ducks"
-      ],
-      "bio": "Niillas contributes Sámi artistic perspectives to the wild duck case.",
+      "role": "Artist",
+      "cases": [],
+      "bio": "Niillas contributes Sámi artistic perspectives to SPECIES.",
       "source": "main"
     },
     {
       "id": "elina-waage-mikalsen",
       "name": "Elina Waage Mikalsen",
       "institution": "Sámi artistic collaboration",
-      "role": "Artist · Wild ducks",
-      "cases": [
-        "wild-ducks"
-      ],
-      "bio": "Elina contributes Sámi artistic perspectives to the wild duck case.",
+      "role": "Artist",
+      "cases": [],
+      "bio": "Elina contributes Sámi artistic perspectives to SPECIES.",
       "source": "main"
     }
   ],

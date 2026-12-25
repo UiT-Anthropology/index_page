@@ -67,10 +67,15 @@ def person_visual(p):
     return f'<div class="person-monogram" aria-hidden="true">{e(initials)}</div>'
 
 def case_card(c, n=1):
-    visual = f'<img src="{ASSETS}{c["image"]}" alt="{e(c["imageAlt"])}" loading="lazy"/>' if c.get('image') else f'<span class="case-number" aria-hidden="true">{n:02d}</span><span class="case-art-name" aria-hidden="true">{e(c["name"])}</span>'
+    cover = c['cardPhoto']
+    visual = f'<img src="{ASSETS}{e(cover["file"])}" alt="{e(cover["alt"])}" loading="lazy" decoding="async"/>'
+    credit = e(cover['credit'])
+    if cover.get('source'):
+        credit = f'<a href="{e(cover["source"])}">{credit} · Wikimedia Commons</a> · <a href="{e(cover["licenseUrl"])}">{e(cover["license"])}</a> · resized / cropped for display'
     group = 'norway' if c['region'].startswith('Norway') else c['region'].lower()
     return f'''<article class="case-tile" data-region="{group}" data-filter-item>
-      <a class="case-art {'is-diagram' if c['id']=='muskoxen' else ''}" href="./case-{c['id']}.html" tabindex="-1" aria-hidden="true">{visual}</a>
+      <a class="case-art case-art--photo" href="./case-{c['id']}.html" tabindex="-1" aria-hidden="true">{visual}</a>
+      <p class="case-photo-credit">Photo: {credit}</p>
       <div class="case-copy"><span class="team-page-kicker">{e(c['region'])}</span><h2><a href="./case-{c['id']}.html">{e(c['name'])} <span aria-hidden="true">↗</span></a></h2><h3>{e(c['title'])}</h3><p>{e(c['summary'])}</p>{tags(c['themes'])}</div></article>'''
 
 def story_card(s):
@@ -83,7 +88,7 @@ def build_cases():
     body = '<h1 class="sr-only">Case studies</h1><section class="editorial-section directory-section" aria-label="Case studies" data-filter-group>'
     body += filters([('all','All regions'),('norway','Norway · Sápmi'),('finland','Finland'),('greenland','Greenland')], 'Filter case studies by region')
     body += '<div class="case-directory">' + ''.join(case_card(c,n) for n,c in enumerate(DATA['cases'],1)) + '</div></section>'
-    write('cases.html', page('Case studies','Seven species and three Arctic research regions.',body,'cases.html'))
+    write('cases.html', page('Case studies','Six species and three Arctic research regions.',body,'cases.html'))
     for c in DATA['cases']:
         body = f'<div class="breadcrumb"><a href="./cases.html">Case studies</a><span>/</span>{e(c["name"])}</div>'
         body += intro(c['region'], e(c['name']) + '.', c['title'])
@@ -103,7 +108,7 @@ def build_cases():
 
 def build_team():
     body = '<h1 class="sr-only">The team</h1><section class="editorial-section directory-section" data-filter-group aria-label="Project contributors">'
-    body += filters([('all','All contributors'),('reindeer','Reindeer'),('king-crabs','King crabs'),('wild-ducks','Wild ducks'),('seals','Seals'),('lapland-cattle','Lapland cattle'),('polar-bears','Polar bears'),('muskoxen','Muskoxen')],'Filter contributors by case')
+    body += filters([('all','All contributors'),('reindeer','Reindeer'),('king-crabs','King crabs'),('seals','Seals'),('lapland-cattle','Lapland cattle'),('polar-bears','Polar bears'),('muskoxen','Muskoxen')],'Filter contributors by case')
     body += '<div class="people-grid">'
     for p in DATA['people']:
         body += f'<article class="person-card" id="{p["id"]}" data-filter-item data-region="{" ".join(p["cases"])}">{person_visual(p)}<div class="person-copy"><span class="team-page-kicker">{e(p["institution"])}</span><h2>{e(p["name"])}</h2><p class="person-role">{e(p["role"])}</p><p>{e(p["bio"])}</p><div class="person-cases">' + ''.join(f'<a href="./case-{cid}.html">{e(CASES[cid]["name"])}</a>' for cid in p['cases']) + '</div>'
@@ -152,7 +157,7 @@ def build_about():
     <p>Collaborative fieldwork and participatory workshops create opportunities to exchange knowledge, identify shared goals and connect research with local priorities. Local and Indigenous partners participate in framing questions as well as developing knowledge.</p>
     <h2>Questions guiding the research</h2><ul class="research-questions"><li>How can environmental conflicts be co-researched through different multispecies ontologies?</li><li>How can local and Indigenous knowledge work alongside research to question approaches to development, management and conservation?</li><li>How can participatory fieldwork and Indigenous methodologies challenge reductive understandings of traditional knowledge?</li><li>How can co-producing knowledge advance sustainable multispecies relations?</li></ul>
     <h2>Towards sustainable multispecies futures</h2><p>The project seeks to strengthen collaboration, identify shared priorities and explore culturally sensitive approaches to environmental management. Its ambition is to build alliances that recognise local aspirations, Indigenous sovereignty and the value of different knowledge traditions.</p>'''
-    body += source_note('main') + '</article><section class="related-links"><a href="./cases.html">Explore the seven cases ↗</a><a href="./team.html">Meet the contributors ↗</a></section>'
+    body += source_note('main') + '</article><section class="related-links"><a href="./cases.html">Explore the six cases ↗</a><a href="./team.html">Meet the contributors ↗</a></section>'
     write('about.html',page('About the project','The vision, questions and collaborative approach behind SPECIES.',body))
 
 def build_home():
@@ -171,7 +176,7 @@ def build_home():
     home = home.replace(old,'Exploring environmental conflicts with researchers, local and Indigenous communities, and artists across Norway, Finland and Greenland.',1)
     home = home.replace(old,'We bring anthropology, ecology, genetics, technology and art into dialogue to co-create knowledge for more sustainable multispecies futures.')
     home = home.replace('Research beyond<br /><em>borders.</em>','Towards shared<br /><em>Arctic futures.</em>')
-    home = re.sub(r'<div class="story-facts".*?</div>\s*</div>\s*</div>', '<div class="story-facts" aria-label="Project at a glance"><div><span>3</span><small>RESEARCH REGIONS</small></div><div><span>7</span><small>SPECIES</small></div><div><span>1</span><small>SHARED ARCTIC</small></div></div>\n</div>',home, count=1,flags=re.S)
+    home = re.sub(r'<div class="story-facts".*?</div>\s*</div>\s*</div>', '<div class="story-facts" aria-label="Project at a glance"><div><span>3</span><small>RESEARCH REGIONS</small></div><div><span>6</span><small>SPECIES</small></div><div><span>1</span><small>SHARED ARCTIC</small></div></div>\n</div>',home, count=1,flags=re.S)
     home = home.replace('Click the pin<br /><em>to discover<br />with the team.</em>','Three regions.<br/><em>Connected lives.</em>')
     # Generated geometry and species share the same projection and viewBox.
     from map_content import build_map
@@ -184,7 +189,7 @@ def build_home():
     cards = ''.join(f'<article class="team-card"><a class="team-photo" href="./team.html#{pid}" aria-label="Read about {e(PEOPLE[pid]["name"])}">{person_visual(PEOPLE[pid])}</a><h2><a href="./team.html#{pid}">{e(PEOPLE[pid]["name"])}</a></h2><p>{e(PEOPLE[pid]["role"])}</p></article>' for pid in selection)
     home = re.sub(r'(<div class="team-viewport"><div class="team-row">).*?(</div></div>)',lambda m:m[1]+cards+m[2],home,count=1,flags=re.S)
     content = '''<section class="home-about section-wrap" aria-labelledby="vision-title"><div><span class="team-page-kicker">THE PROJECT</span><h2 id="vision-title">How do we<br/><em>live together?</em></h2></div><div><p>Across the Arctic, relationships between people, animals and landscapes are changing. SPECIES brings different forms of knowledge into dialogue to explore environmental conflict, cultural practices and more sustainable shared futures.</p><a class="text-link" href="./about.html">Our questions and approach ↗</a></div></section>'''
-    content += '<section class="projects section-wrap" id="projects" aria-labelledby="projects-title"><div class="section-heading"><div><div class="section-meta"><span>CASE STUDIES</span></div><h2 id="projects-title">Seven species.<br/>Many ways of knowing.</h2></div><a class="text-link" href="./cases.html">Explore every case ↗</a></div><div class="home-case-grid">' + ''.join(case_card(c,n) for n,c in enumerate(DATA['cases'],1)) + '</div></section>'
+    content += '<section class="projects section-wrap" id="projects" aria-labelledby="projects-title"><div class="section-heading"><div><div class="section-meta"><span>CASE STUDIES</span></div><h2 id="projects-title">Six species.<br/>Many ways of knowing.</h2></div><a class="text-link" href="./cases.html">Explore every case ↗</a></div><div class="home-case-grid">' + ''.join(case_card(c,n) for n,c in enumerate(DATA['cases'],1)) + '</div></section>'
     content += '<section class="editorial-section home-notes"><div class="editorial-heading"><span class="team-page-kicker">FROM THE FIELD</span><h2>Research taking shape.</h2></div><div class="story-grid">'+''.join(story_card(STORIES[s]) for s in ['ajos','muskox-model','genomics'])+'</div><a class="text-link" href="./field-notes.html">All field notes ↗</a></section>'
     home = re.sub(r'<section class="projects section-wrap".*?</section>',lambda m:content,home,count=1,flags=re.S)
     partners = [('uit.png', 'UiT The Arctic University of Norway', 'uit'), ('lapland.svg', 'University of Lapland', 'lapland'), ('luke.svg', 'Natural Resources Institute Finland (Luke)', 'luke'), ('aarhus.png', 'Aarhus University', 'aarhus'), ('aalborg.svg', 'Aalborg University', 'aalborg'), ('cambridge.svg', 'University of Cambridge', 'cambridge'), ('niva.svg', 'Norwegian Institute for Water Research (NIVA)', 'niva')]
@@ -200,4 +205,4 @@ if __name__ == '__main__':
     build_media()
     build_about()
     build_home()
-    print(f'Built homepage, 7 cases, {len(PEOPLE)} contributor profiles, {len(STORIES)} notes, about and media pages.')
+    print(f'Built homepage, {len(CASES)} cases, {len(PEOPLE)} contributor profiles, {len(STORIES)} notes, about and media pages.')

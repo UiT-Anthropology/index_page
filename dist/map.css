@@ -10,7 +10,10 @@
 .map-callouts line { stroke:#d0e9dc; stroke-width:1.6; stroke-dasharray:4 4; opacity:.7; }
 .map-callouts circle { fill:#e5f3e8; stroke:#164d39; stroke-width:2; }
 .species-pin { display:grid; place-items:center; }
-.species-pin > svg { width:100%; height:100%; fill:none; stroke:#164d39; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+.species-pin .species-photo { display:block; width:100%; height:100%; min-height:0; overflow:hidden; border-radius:50%; }
+.species-pin .species-photo img { display:block; width:100%; height:100%; object-fit:cover; object-position:var(--photo-position,50% 50%); transform:scale(var(--photo-scale,1)); transform-origin:var(--photo-position,50% 50%); }
+.pin-popup .map-photo-credit { margin-top:16px; padding-top:12px; border-top:1px solid #b5c9be; font:400 12px/1.6 Outfit,Arial,sans-serif; color:#456268; }
+.map-photo-credit a { text-decoration:underline; text-underline-offset:2px; }
 .species-pin-name { position:absolute; top:calc(100% + 9px); left:50%; transform:translateX(-50%); white-space:nowrap; color:#dfede6; background:#071724db; border-radius:3px; padding:4px 7px; font:500 11px/1.2 Outfit,Arial,sans-serif; pointer-events:none; }
 .species-pin.is-featured .species-pin-name { display:none; }
 .map-legend { margin-top:26px; max-width:365px; }
