@@ -24,7 +24,7 @@ def write(name, content):
 
 def header(active=''):
     links = [('cases.html','Case Studies'), ('team.html','The Team'),
-             ('multimedia.html','Multimedia'), ('field-notes.html','Field Notes')]
+             ('field-notes.html','Field Notes')]
     def link(file, label):
         current = ' aria-current="page"' if active == file else ''
         return f'<a href="./{file}"{current}>{label}</a>'
@@ -103,7 +103,7 @@ def build_cases():
         body += '<ul class="people-links">' + ''.join(f'<li><a href="./team.html#{pid}">{e(PEOPLE[pid]["name"])}</a><small>{e(PEOPLE[pid]["institution"])}</small></li>' for pid in c['people']) + '</ul></aside></div>'
         if c.get('stories'):
             body += '<section class="editorial-section"><div class="editorial-heading"><span class="team-page-kicker">RESEARCH IN PRACTICE</span><h2>Stories from this case.</h2></div><div class="story-grid">' + ''.join(story_card(STORIES[s]) for s in c['stories']) + '</div></section>'
-        body += '<section class="related-links"><a href="./cases.html">← All case studies</a><a href="./multimedia.html">Explore the media collection ↗</a></section>'
+        body += '<section class="related-links"><a href="./cases.html">← All case studies</a><a href="./field-notes.html">Explore the field notes ↗</a></section>'
         write(f'case-{c["id"]}.html',page(c['name'],c['summary'],body,'cases.html'))
 
 def build_team():
@@ -121,36 +121,30 @@ def build_team():
 def build_stories():
     body = '<h1 class="sr-only">Field notes</h1><section class="editorial-section directory-section" data-filter-group aria-label="Field notes and activities">' + filters([('all','All notes'),('seals','Baltic seals'),('muskoxen','Muskoxen'),('lapland-cattle','Lapland cattle')],'Filter notes by case')
     body += '<div class="story-grid">' + ''.join(story_card(s) for s in DATA['stories']) + '</div></section>'
-    write('field-notes.html',page('Field notes','Field stories, research updates and activities from SPECIES.',body,'field-notes.html'))
+    write('field-notes.html',page('Field notes','Field stories, research updates, photographs and research materials from SPECIES.',body,'field-notes.html'))
     for s in DATA['stories']:
         body = '<div class="breadcrumb"><a href="./field-notes.html">Field notes</a><span>/</span>' + e(s['category']) + '</div>'
         body += intro(s['category']+' · '+s['region'],e(s['title']),s['summary'])
         body += '<article class="reading-column"><div class="article-meta"><span>'+e(s['period'])+'</span><span>'+e(s['byline'])+'</span></div>'
-        if s.get('image'):
-            body += photo(s['image'],s['imageAlt'],s['credit'],'diagram' if s['id']=='muskox-model' else '')
         for section in s['body']:
             body += '<h2>'+e(section[0])+'</h2>'+''.join('<p>'+e(t)+'</p>' for t in section[1:])
+        if s.get('media'):
+            body += '<section class="note-media" aria-labelledby="note-media-title"><h2 id="note-media-title">Photos and research materials</h2><div class="note-media-gallery">'
+            for media in s['media']:
+                credit=e(media['credit'])
+                if media.get('source'):
+                    credit=f'<a href="{e(media["source"])}">{credit}</a> · <a href="{e(media["licenseUrl"])}">{e(media["license"])}</a> · resized / cropped for display'
+                if media.get('context'):
+                    credit+=' '+e(media['context'])
+                cls='diagram' if media.get('type')=='diagram' else ''
+                body+=f'<figure class="editorial-figure {cls}"><a href="{ASSETS}{e(media["file"])}"><img src="{ASSETS}{e(media["file"])}" alt="{e(media["alt"])}" loading="lazy"/></a><figcaption>{credit} <a href="{ASSETS}{e(media["file"])}">View full image</a></figcaption></figure>'
+            body+='</div></section>'
+        if s.get('downloads'):
+            body+='<div class="note-downloads">'+''.join(f'<a href="./{e(item["file"])}" download>{e(item["label"])}</a>' for item in s['downloads'])+'</div>'
         body += source_note(s['source']) + '</article>'
+
         body += f'<section class="related-links"><a href="./field-notes.html">← All field notes</a><a href="./case-{s["case"]}.html">Explore the {e(CASES[s["case"]]["name"])} case ↗</a></section>'
         write('note-'+s['id']+'.html',page(s['title'],s['summary'],body,'field-notes.html'))
-
-def build_media():
-    media = [
-      ('lapland-cattle','finncattle-pasture.webp','Northern Finncattle in pasture','White Northern Finncattle grazing in a green pasture','Photo: Annu Puurunen.'),
-      ('lapland-cattle','finncattle-woodland.webp','Cattle in a northern landscape','Northern Finncattle standing in a wooded landscape','Photo: Juha Kantanen.'),
-      ('lapland-cattle','finncattle-archive.webp','Northern Finncattle archive','A white Northern Finncattle cow in a wooded pasture','Photo: Luke Archive.'),
-      ('muskoxen','muskox-model.png','Inside a developing model','Working diagram of muskox foraging, energy budgets, movement and reproduction','SPECIES WP3 working conceptual diagram; model development, not simulation results.'),
-      ('seals','seal-skins.webp','Skins and material practices','Stacks of seal skins beside larger hides in a workshop','Supplied with the Finland fieldwork materials. Photographer and location not specified.')]
-    for person in DATA['people']:
-        if person.get('image'):
-            media.append(('portraits', person['image'], person['name'], 'Portrait of ' + person['name'], 'Supplied in the SPECIES research materials.'))
-    body = '<h1 class="sr-only">Multimedia</h1><section class="editorial-section directory-section" data-filter-group aria-label="Media collection"><p><a class="text-link" href="./resources.html">Source documents and original image downloads ↗</a></p>' + filters([('all','All media'),('lapland-cattle','Lapland cattle'),('muskoxen','Muskoxen'),('seals','Seals'),('portraits','Team portraits')],'Filter media by case') + '<div class="media-grid">'
-    for cid,filename,title,alt,credit in media:
-        destination = 'team.html' if cid == 'portraits' else 'case-' + cid + '.html'
-        label = 'Meet the team' if cid == 'portraits' else CASES[cid]['name'] + ' case'
-        body += f'<article class="media-tile" data-filter-item data-region="{cid}">{photo(filename,alt,credit,"diagram" if cid=="muskoxen" else "")}<h2>{e(title)}</h2><a class="text-link" href="./{destination}">{e(label)} →</a></article>'
-    body += '</div></section><section class="editorial-section download-panel"><div><span class="team-page-kicker">FURTHER READING</span><h2>The Luke research update.</h2><p>Read the complete September 2026 contribution, including research descriptions, team biographies, activities and photographs.</p></div><a class="outline-link" href="./assets/species/luke-research-update.pdf" download>Download PDF · 938 KB ↓</a></section>'
-    write('multimedia.html',page('Multimedia','Photography and research diagrams from SPECIES.',body,'multimedia.html'))
 
 def build_about():
     body = intro('SUSTAINABLE SPECIES IN THE ARCTIC','Shared worlds.<br/>Different perspectives.', 'How can we create sustainable futures for humans and other species in a rapidly changing Arctic?')
@@ -208,9 +202,8 @@ if __name__ == '__main__':
     build_cases()
     build_team()
     build_stories()
-    build_media()
     build_about()
     build_home()
     import runpy
     runpy.run_path(str(ROOT / 'build-drive-library.py'), run_name='__main__')
-    print(f'Built homepage, 6 cases, {len(PEOPLE)} contributor profiles, {len(STORIES)} notes, about and media pages.')
+    print(f'Built homepage, 6 cases, {len(PEOPLE)} contributor profiles, {len(STORIES)} notes, and about pages.')

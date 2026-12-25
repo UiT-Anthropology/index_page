@@ -99,7 +99,7 @@ lines = [
 ]
 for entry in entries:
     file = entry['file']
-    reading = f'[完整文本]({entry["page"]})' if entry.get('page') else ('图片展示于资料库和 Multimedia' if entry['kind'] == 'image' else 'ZIP 可下载；内部文档和图片单独列出')
+    reading = f'[完整文本]({entry["page"]})' if entry.get('page') else ('图片展示于资料库、相关 Field Notes 或团队页面' if entry['kind'] == 'image' else 'ZIP 可下载；内部文档和图片单独列出')
     uses = '、'.join(f'[{url}]({url})' for url in entry['uses'])
     lines.append(f'| [{entry["title"]}]({inherited_url(entry)}) | {entry["description"]} | {entry["folder"]} | [原件]({file}) | {reading} | {uses} |')
 lines += ['', '## 图片与署名', '', '| 图片 | 原件 | 网页预览 | 来源及署名 |', '|---|---|---|---|']
@@ -114,7 +114,7 @@ lines += [
     '- 补充麝牛引入历史、北极熊与麝牛关系、牛的保种场/冷冻库/种群记录、研究联盟合作与具体研究方向。',
     '- 芬兰田野札记补充 ajopuu、文化遗产申请经历、捕鱼设备设计、鱼卵加工与季节实践；完整源稿保留作者对法律、健康与价格等问题的原始说法。',
     '- 文本阅读页明确作者及资料时间，完整保留源材料与其编辑后案例/札记的区别。',
-    '- 已有八张成员头像、三张牛照片、皮张照片和模型图全部在资料库及 Multimedia 汇总。',
+    '- 成员头像保留在团队和资料库；牛照片、皮张照片和模型图整合进相关 Field Notes。',
     '- 此次增加内容沿用网站已有英语；浏览器语言不受支持时显示英语。', '',
     '## 资料尚未提供的内容', '',
     '- Florian 原文中的捕鱼、鱼体标记、冰上狩猎、工具和加工等具名照片，当前 Drive 目录及原 Word 内均无对应图片。原文保留文件名引用，网页不伪造照片。',

@@ -43,7 +43,7 @@ supplied originals and the six-page Luke PDF. Original media and the PDF are ret
 ## Structure and verification
 
 The static output has a homepage, About, case directory, six case pages, a
-contributor directory, media collection, field-notes index and six note pages.
+contributor directory, field-notes index with integrated photos and research materials and six note pages.
 Regions, contributors, notes and media can be filtered without hiding content from
 visitors with JavaScript disabled. Cases, contributors, media and notes cross-link.
 The existing shared header and homepage scroll animation are retained.

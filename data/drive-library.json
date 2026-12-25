@@ -76,8 +76,7 @@
       "uses": [
         "resources.html",
         "team.html",
-        "note-muskox-model.html",
-        "multimedia.html"
+        "note-muskox-model.html"
       ],
       "bytes": 1859338,
       "sha256": "92b1b646d41f0d43f2371b08262db1424881b286ac3235252208c6f70504237e",
@@ -118,8 +117,7 @@
         "note-genomics.html",
         "note-bovine-symposium.html",
         "note-multiomics-workshop.html",
-        "team.html",
-        "multimedia.html"
+        "team.html"
       ],
       "bytes": 960590,
       "sha256": "da610041aabfde80bf7ec2656cd09237a589d9b0c8c362021e8c11b5c9224b64",
@@ -138,8 +136,7 @@
       "kind": "image",
       "uses": [
         "team.html#heidi-konttinen",
-        "index.html",
-        "multimedia.html"
+        "index.html"
       ],
       "bytes": 2123682,
       "sha256": "54b52fe2000d0381a961351de2356d641cdcb09bd28a5301f93dbd2e38a8a6c2",
@@ -158,8 +155,7 @@
       "kind": "image",
       "uses": [
         "case-seals.html",
-        "note-seal-practices.html",
-        "multimedia.html"
+        "note-seal-practices.html"
       ],
       "bytes": 6130957,
       "sha256": "cba1c25826d2f57a1d5193b07eaf2c89513d76320fc9673c9fa5f340bae87590",
@@ -212,8 +208,7 @@
       "kind": "image",
       "uses": [
         "case-muskoxen.html",
-        "note-muskox-model.html",
-        "multimedia.html"
+        "note-muskox-model.html"
       ],
       "bytes": 264192,
       "sha256": "09086a7c56875ec6e7fb8b69b55df420f3bae90bc9cc0a517ff1a06e26a263a7",
@@ -231,8 +226,7 @@
       "kind": "image",
       "uses": [
         "team.html#benjamin-dupuis",
-        "index.html",
-        "multimedia.html"
+        "index.html"
       ],
       "bytes": 766213,
       "sha256": "b0588bd9dea14e20c038ec78a8deb9886a22257f097967ef97051d5fdaace26f",
@@ -250,8 +244,7 @@
       "kind": "image",
       "uses": [
         "team.html#floris-van-beest",
-        "index.html",
-        "multimedia.html"
+        "index.html"
       ],
       "bytes": 594961,
       "sha256": "22c27b6e98bd586326d988ab5680726b431699445c68cb7ba4b4ba5f995d257c",
@@ -270,7 +263,7 @@
       "uses": [
         "team.html#juha-kantanen",
         "index.html",
-        "multimedia.html"
+        "note-bovine-symposium.html"
       ],
       "bytes": 30191,
       "sha256": "4e02646c004a6a644c9b2d0b3a5a2d7684c2c27ac86d36a8a9b929adf09bbdaa",
@@ -289,7 +282,7 @@
       "kind": "image",
       "uses": [
         "team.html#kisun-pokharel",
-        "multimedia.html"
+        "note-multiomics-workshop.html"
       ],
       "bytes": 18805,
       "sha256": "5ead29ff347bc4fe90db849c644710ea9d3694b96f3474393c8608dbd2d3da0f",
@@ -307,8 +300,7 @@
       "file": "assets/drive/rodney-okwasiimire.jpg",
       "kind": "image",
       "uses": [
-        "team.html#rodney-okwasiimire",
-        "multimedia.html"
+        "team.html#rodney-okwasiimire"
       ],
       "bytes": 9952,
       "sha256": "bb2b5045af3ebd1f7939d4ca32bdff11e16bccdf8309f1a60ad994ed707d19b5",
@@ -326,8 +318,7 @@
       "file": "assets/drive/melak-weldenegodguad.jpg",
       "kind": "image",
       "uses": [
-        "team.html#melak-weldenegodguad",
-        "multimedia.html"
+        "team.html#melak-weldenegodguad"
       ],
       "bytes": 35210,
       "sha256": "42c606c50e988bee778b16e9a8c9956d4450524363589fccec2a8003f04883de",
@@ -345,8 +336,7 @@
       "file": "assets/drive/jonne-pohjankukka.jp2",
       "kind": "image",
       "uses": [
-        "team.html#jonne-pohjankukka",
-        "multimedia.html"
+        "team.html#jonne-pohjankukka"
       ],
       "bytes": 28960,
       "sha256": "88134459a09617dbe5d07f106636665e1c3ec688a9c48a654ce58a7840c96426",
@@ -365,7 +355,7 @@
       "kind": "image",
       "uses": [
         "case-lapland-cattle.html",
-        "multimedia.html"
+        "note-genomics.html"
       ],
       "bytes": 233990,
       "sha256": "c99af302170b145d03900ea256d59186656b74ec7d7f118468d6320a8165a92e",
@@ -383,8 +373,7 @@
       "file": "assets/drive/finncattle-woodland.jpg",
       "kind": "image",
       "uses": [
-        "note-genomics.html",
-        "multimedia.html"
+        "note-genomics.html"
       ],
       "bytes": 327380,
       "sha256": "80829697c996beb2fe0b9b36eb3e0009a329e2b98adf817f665be1f8b820ae3b",
@@ -402,7 +391,7 @@
       "file": "assets/drive/finncattle-archive.jpg",
       "kind": "image",
       "uses": [
-        "multimedia.html"
+        "note-genomics.html"
       ],
       "bytes": 218322,
       "sha256": "cf6a4bdfafb50038b566bf62ef731cf56e9085da2caf2c5f896c3975a8465465",

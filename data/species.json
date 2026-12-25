@@ -491,7 +491,24 @@
           "Researchers joined the cleaning, salting and freezing of salmon roe. Florian relates this practical participation to a making approach, citing Ingold (2013) in the source account. Working together opened conversations that went beyond formal interviews."
         ]
       ],
-      "source": "florian"
+      "source": "florian",
+      "media": [
+        {
+          "file": "seals-case-image.webp",
+          "alt": "Grey seal pup resting among rocks on the coast of Estonia",
+          "credit": "Jaan Minakov",
+          "source": "https://commons.wikimedia.org/wiki/File:Grey_Seal_pup,_Estonia.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "context": "Baltic seal species photograph for context; this is not a photograph of the Ajos fieldwork."
+        }
+      ],
+      "downloads": [
+        {
+          "file": "assets/drive/finland-fieldwork.docx",
+          "label": "Download source document"
+        }
+      ]
     },
     {
       "id": "seal-practices",
@@ -502,9 +519,6 @@
       "case": "seals",
       "summary": "Sea-ice hunting, skins and shared practical work offer ways to understand the cultural relationships surrounding Baltic seals.",
       "byline": "Adapted from Florian Stammler’s Finland fieldwork update",
-      "image": "seal-skins.webp",
-      "imageAlt": "Seal skins stacked beside other animal hides in a workshop",
-      "credit": "Image supplied with the Finland fieldwork materials. Photographer not specified; the photograph is not assigned a fieldwork location.",
       "body": [
         [
           "Learning on the ice",
@@ -534,7 +548,21 @@
           "The fieldwork account also compares local sealing practices with the circulation of skins from Greenland and describes seal fat used in traditional house paint. The complete source account preserves the author’s discussion of trade, regulation and material uses."
         ]
       ],
-      "source": "florian"
+      "source": "florian",
+      "media": [
+        {
+          "file": "seal-skins.webp",
+          "alt": "Seal skins stacked beside other animal hides in a workshop",
+          "credit": "Image supplied with the Finland fieldwork materials. Photographer not specified; the photograph is not assigned a fieldwork location.",
+          "type": "photo"
+        }
+      ],
+      "downloads": [
+        {
+          "file": "assets/drive/finland-fieldwork.docx",
+          "label": "Download source document"
+        }
+      ]
     },
     {
       "id": "muskox-model",
@@ -545,9 +573,6 @@
       "case": "muskoxen",
       "summary": "A research visit to Winnipeg helped the WP3 team develop the connection between animal movement, energy budgets and population change.",
       "byline": "Adapted from the SPECIES WP3 project update",
-      "image": "muskox-model.png",
-      "imageAlt": "Conceptual research diagram linking muskox foraging and movement with energy reserves and reproduction",
-      "credit": "SPECIES WP3 working conceptual diagram. This is a research framework, not a completed simulation result.",
       "body": [
         [
           "Building on an existing model",
@@ -563,7 +588,21 @@
           "The longer-term aim is to co-design a conservation toolkit with hunters and wildlife managers. The work described here is model development; management scenarios and results will be shared as the research progresses."
         ]
       ],
-      "source": "wp3update"
+      "source": "wp3update",
+      "media": [
+        {
+          "file": "muskox-model.png",
+          "alt": "Conceptual research diagram linking muskox foraging and movement with energy reserves and reproduction",
+          "credit": "SPECIES WP3 working conceptual diagram. This is a research framework, not a completed simulation result.",
+          "type": "diagram"
+        }
+      ],
+      "downloads": [
+        {
+          "file": "assets/drive/wp3-project-update.docx",
+          "label": "Download source document"
+        }
+      ]
     },
     {
       "id": "genomics",
@@ -574,9 +613,6 @@
       "case": "lapland-cattle",
       "summary": "The Luke team combines genomic and gene-expression data to investigate the resilience of northern livestock breeds.",
       "byline": "Adapted from the Luke September 2026 website update",
-      "image": "finncattle-woodland.webp",
-      "imageAlt": "Northern Finncattle standing in a wooded landscape",
-      "credit": "Photo: Juha Kantanen. Supplied in the Luke September 2026 update.",
       "body": [
         [
           "Northern breeds, connected questions",
@@ -604,7 +640,31 @@
           "The September 2026 contribution records approximately 850 Northern Finncattle breeding cows, a principal conservation herd at Vocational College Lappia in Tervola, and embryos and semen held in the national animal genetic resources cryobank."
         ]
       ],
-      "source": "luke"
+      "source": "luke",
+      "media": [
+        {
+          "file": "finncattle-woodland.webp",
+          "alt": "Northern Finncattle standing in a wooded landscape",
+          "credit": "Photo: Juha Kantanen. Supplied in the Luke September 2026 update.",
+          "type": "photo"
+        },
+        {
+          "file": "finncattle-pasture.webp",
+          "alt": "Northern Finncattle in a green pasture",
+          "credit": "Photo: Annu Puurunen. Supplied in the Luke September 2026 update."
+        },
+        {
+          "file": "finncattle-archive.webp",
+          "alt": "Northern Finncattle in an archive photograph",
+          "credit": "Photo: Luke Archive. Supplied in the Luke September 2026 update."
+        }
+      ],
+      "downloads": [
+        {
+          "file": "assets/drive/luke-update.pdf",
+          "label": "Download source PDF"
+        }
+      ]
     },
     {
       "id": "bovine-symposium",
@@ -621,7 +681,20 @@
           "The Luke update records an oral presentation by Juha Kantanen, “Northern Eurasian Bovine Genetic Resources”, at the International Symposium on Bovine Genetic Resources 2026, held at Jilin Agricultural University in Changchun, China, on 16–18 September 2026."
         ]
       ],
-      "source": "luke"
+      "source": "luke",
+      "media": [
+        {
+          "file": "juha-kantanen.webp",
+          "alt": "Portrait of Juha Kantanen",
+          "credit": "Portrait supplied in the Luke September 2026 update. This is a contributor portrait, not a photograph of the symposium."
+        }
+      ],
+      "downloads": [
+        {
+          "file": "assets/drive/luke-update.pdf",
+          "label": "Download source PDF"
+        }
+      ]
     },
     {
       "id": "multiomics-workshop",
@@ -638,7 +711,20 @@
           "The Luke update records Kisun Pokharel’s participation in the workshop “Machine Learning for Multi-Omics Integration”, held on 15–17 December 2025 at the University of Barcelona’s Faculty of Biology, within the Department of Evolutionary Biology, Ecology and Environmental Sciences and IRBio."
         ]
       ],
-      "source": "luke"
+      "source": "luke",
+      "media": [
+        {
+          "file": "kisun-pokharel.webp",
+          "alt": "Portrait of Kisun Pokharel",
+          "credit": "Portrait supplied in the Luke September 2026 update. This is a contributor portrait, not a photograph of the workshop."
+        }
+      ],
+      "downloads": [
+        {
+          "file": "assets/drive/luke-update.pdf",
+          "label": "Download source PDF"
+        }
+      ]
     }
   ],
   "sources": {
